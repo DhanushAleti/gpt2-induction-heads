@@ -1,0 +1,54 @@
+GPT-2-small L5H5 Ablation Robustness
+====================================
+
+Number of sequences: 5
+Sequence length per half: 20
+Ablated head: L5H5
+
+Seed 100
+  Clean target logit: 15.041125
+  Ablated target logit: 13.678345
+  Logit drop: 1.362781
+  Clean accuracy: 0.947
+  Ablated accuracy: 0.895
+  Accuracy change: -0.053
+
+Seed 101
+  Clean target logit: 16.235357
+  Ablated target logit: 14.398414
+  Logit drop: 1.836944
+  Clean accuracy: 0.947
+  Ablated accuracy: 0.895
+  Accuracy change: -0.053
+
+Seed 102
+  Clean target logit: 15.034147
+  Ablated target logit: 14.342867
+  Logit drop: 0.691280
+  Clean accuracy: 0.947
+  Ablated accuracy: 0.947
+  Accuracy change: 0.000
+
+Seed 103
+  Clean target logit: 15.628474
+  Ablated target logit: 13.767299
+  Logit drop: 1.861176
+  Clean accuracy: 0.895
+  Ablated accuracy: 0.789
+  Accuracy change: -0.105
+
+Seed 104
+  Clean target logit: 16.382330
+  Ablated target logit: 14.954883
+  Logit drop: 1.427447
+  Clean accuracy: 0.947
+  Ablated accuracy: 0.947
+  Accuracy change: 0.000
+
+Aggregate
+Mean clean target logit: 15.664287
+Mean ablated target logit: 14.228361
+Mean logit drop: 1.435925
+Positive logit drops: 5/5
+Mean clean accuracy: 0.937
+Mean ablated accuracy: 0.895
