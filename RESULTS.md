@@ -37,3 +37,22 @@ Sequence length per half: 20
 - Positive logit drops: 5/5
 - Mean clean accuracy: 0.937
 - Mean ablated accuracy: 0.895
+
+## Project Progress — 2026-08-17
+
+### Current Status
+
+The project has completed the initial GPT-2 small induction-head analysis and robustness evaluation.
+
+Current tracked artifacts include:
+
+- Induction scores across attention heads
+- Attention visualization
+- Induction-score visualization
+- Ablation robustness results
+- Experimental tracking and progress documentation
+
+### Next Step
+
+Consolidate the experimental findings into a reproducible final analysis and document the interpretation of the strongest induction-head candidates.
+
